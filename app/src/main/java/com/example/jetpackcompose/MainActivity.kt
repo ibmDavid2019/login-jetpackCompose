@@ -100,7 +100,7 @@ fun AuthScreen() {
                 Spacer(modifier = Modifier.height(16.dp))
                 
                 Text(
-                    text = if (isLogin) "Bem vindo de volta" else "Criar Conta",
+                    text = if (isLogin) "Bem-vindo de volta" else "Criar Conta",
                     style = MaterialTheme.typography.headlineMedium.copy(
                         fontWeight = FontWeight.Bold,
                         color = Color.White,
@@ -109,7 +109,7 @@ fun AuthScreen() {
                 )
                 
                 Text(
-                    text = if (isLogin) "Faça login para continuar sua jornada" else "Start your meditation journey today",
+                    text = if (isLogin) "Faça login para continuar sua jornada" else "Comece sua jornada de meditação hoje",
                     style = MaterialTheme.typography.bodyMedium.copy(
                         color = Color.White.copy(alpha = 0.7f),
                         fontWeight = FontWeight.Light
@@ -124,7 +124,7 @@ fun AuthScreen() {
                     Spacer(modifier = Modifier.height(16.dp))
                 }
                 
-                MeditationTextField(label = "Email", icon = Icons.Default.Email)
+                MeditationTextField(label = "E-mail", icon = Icons.Default.Email)
                 Spacer(modifier = Modifier.height(16.dp))
                 
                 MeditationTextField(
@@ -144,7 +144,7 @@ fun AuthScreen() {
                     colors = ButtonDefaults.buttonColors(containerColor = MintGreen)
                 ) {
                     Text(
-                        text = if (isLogin) "Entrar" else "Sign Up",
+                        text = if (isLogin) "Entrar" else "Cadastrar-se",
                         color = ForestGreen,
                         fontWeight = FontWeight.Bold,
                         fontSize = 16.sp
@@ -155,7 +155,7 @@ fun AuthScreen() {
 
                 TextButton(onClick = { isLogin = !isLogin }) {
                     Text(
-                        text = if (isLogin) "Não tem uma conta? increver-se" else "Already have an account? Sign In",
+                        text = if (isLogin) "Não tem uma conta? Inscrever-se" else "Já tem uma conta? Entrar",
                         color = SoftMint.copy(alpha = 0.9f)
                     )
                 }
